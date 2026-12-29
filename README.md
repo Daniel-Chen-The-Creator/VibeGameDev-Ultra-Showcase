@@ -11,11 +11,13 @@
 - After clearing a room and choosing whether to take its reward, look for one of three optional lantern vigils. Hold out for two more waves to earn ink and a paper ward.
 - Revisit a decision at the well or begin a fresh run with the techniques you learned. The interface supports Simplified Chinese and English.
 
-In the latest playtest, close-range talismans moved clear of the hero’s shoulders. The half-slope warning now leaves the arrow fan visible in both languages. At the bridge, captions stayed clear of the sweep in both camera modes. Pausing and releasing the attack key no longer leaves a stray sword trail.
+The latest build sharpens the ground, hems and sword silhouettes for Retina displays. At the nest, a diving threat casts a shadow. The prompt now tells you how to get clear, then recedes once you move to safety. A candle marks each bow at the banquet.
 
-Nine scripted journeys covered 31 story events. All 72 recorded event outcomes matched between the project and the exported game. The 0.5.0 revision passed 25,416 checks across 65 groups. Its exported game data passed a separate 4,463 checks.
+**Local Mac build 0.5.2** passed 25,801 checks in 68 groups. The exported game data passed another 4,796 checks. Nine scripted journeys covered 31 story events. All 72 recorded event outcomes matched between the project and the exported game.
 
-The game source and production art remain private. Testing used scripted input on an Apple M2 Mac. First-time player feedback is still pending.
+Across five real-time runs at 2560 × 1440 on an Apple M2, the 95th percentile frame interval was 17.19 ms. Seven of 34,443 intervals exceeded 25 ms. A separate 104-seed test checked paths through 2,288 generated locations and 2,600 reward offers.
+
+The game source and production art remain private. These measurements use scripted input. First-time player feedback is still pending.
 
 ## Earlier experiment · Bank shot
 
