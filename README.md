@@ -2,6 +2,18 @@
 
 **2D action roguelike** · Pixel art · Godot 4.8 · Three-person team · Early development
 
+## Shentian · 沉天
+
+A second prototype explores a different question. Can you keep moving away from danger while striking back in another direction?
+
+**M0 · First integration.** Move with WASD and press an arrow key to turn and strike. The first Godot test connects the player to a live target. A single swing reduces its health from 60 to 48. Replaying the same hit leaves it at 48, and retrying resets it to 60. The injured bystander takes no sword damage.
+
+The input tests cover all 16 pairings of cardinal movement and attack directions. These are automated checks. Player preference and difficulty still need playtesting.
+
+Next up is a rescue in flooded terraces, the first playable encounter in a planned two-chapter demo.
+
+## Earlier experiment · Bank shot
+
 What if the fastest way to hit an enemy behind cover is to aim at the wall?
 
 ![A gold blade bounces off the upper wall, clears a stone pillar and reaches the red target.](art/bank-shot.svg)
