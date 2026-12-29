@@ -4,13 +4,13 @@
 
 ## Shentian · 沉天
 
-**Two Lanterns** and the opening of **Please Leave My Name** now connect across 13 locations in the private Godot build. Follow a procession through a flooded valley. Decisions you make before leaving town change which routes are available at the old well.
+**Two Lanterns** and **Please Leave My Name** now play from the title screen through the end of the second chapter. The private Godot build contains 22 locations. Your preparations affect which of three paths you can take. Each path has a different cost and an optional investigation.
 
-- Walk with WASD and strike independently with the arrow keys. Use Shift to trace a talisman and Space to turn a dodge into a corner in the stroke.
-- Try two swords and twelve upgrades. Learn a technique from a spirit, invite it to travel with you, or go on alone.
-- Tab opens a bilingual folio. Pin one technique beneath the lantern or reassign a companion when the area is safe. Projectile visibility has three settings.
+- Walk with WASD, strike with the arrow keys and trace a talisman with Shift. You can use a press-and-release gesture or toggle the brush.
+- Choose between two swords, twelve upgrades and three spirit companions. The story also works with no upgrades or companions.
+- Reconsider a decision at the well, or start another run with the techniques you learned. The folio supports English and Simplified Chinese.
 
-The macOS integration run passed 2,824 automated checks in 27 groups. Eight preparation combinations were played through to the junction. Across a 244-frame test, all three projectile styles produced identical trajectories and health changes. The current build stops at the route choice. The three paths and their shared ending are in development. Player testing is still ahead.
+Nine automated playthroughs covered all 31 story events. The macOS integration run passed 9,673 checks in 48 groups. A follow-up audio cleanup patch preserved the results of all nine journeys. These are scripted tests. First-time player feedback and real-time frame pacing are still being evaluated.
 
 ## Earlier experiment · Bank shot
 
