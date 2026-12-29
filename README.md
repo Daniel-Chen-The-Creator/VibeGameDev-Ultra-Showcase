@@ -11,15 +11,17 @@
 - After clearing a room and choosing whether to take its reward, look for one of three optional lantern vigils. Hold out for two more waves to earn ink and a paper ward.
 - Revisit a decision at the well or begin a fresh run with the techniques you learned. The interface supports Simplified Chinese and English.
 
-The camera now keeps the observer, the person bowing and the guest in view at all 47 tables. Press E in the central aisle to watch. If you get too close, your silhouette fades and the water spirit settles beside your coat. Walk or dodge to leave the close view. A single candle follows the procession.
+The camera keeps the observer, the person bowing and the guest in view at all 47 tables. Press E in the central aisle to watch. If you get too close, your silhouette fades and the water spirit settles beside your coat. Walk or dodge to leave the close view. A single candle follows the procession.
 
-In nine locations, music now starts from its cue point just after the first new frame is drawn. Hold a movement key as you cross a doorway, then tap an arrow key to strike in the next room. If you were holding Shift before you entered, releasing it on the other side costs no ink.
+At the nest, watch the golden eye and step out of the ring. The bird now banks into view before a left-side dive. The lantern display folds into a single row as you approach it. You can still see your health, ink, dodge timer and paper ward while moving along the wall.
 
-**Local Mac build 0.5.4** passed 26,173 checks in 71 groups. The exported game data passed 5,168 checks. Nine scripted journeys covered 31 story events. All 72 required outcomes and four additional event records matched between the project and the exported game.
+Across 16 scripted left-side approaches, the golden eye appeared in all 144 sampled warning frames, up from zero. It remained visible in all nine samples from the right-side control. This checks the pixels at the expected eye position. How quickly a player notices them still needs playtesting.
 
-Five real-time runs on an Apple M2 at 2560 × 1440 gave a 95th percentile frame interval of 17.18 ms. Of 34,448 intervals, 3 exceeded 25 ms. The 95th percentile for the 83 room transitions was 17.39 ms. Camera positions stayed on the logical pixel grid within recording precision across 14,440 pairs of panning frames at constant zoom.
+**Local Mac build 0.5.5** passed 26,233 checks in 71 groups. The exported game data passed 5,479 checks. Nine scripted journeys covered 31 story events. All 72 required outcomes and four additional event records matched between the project and the exported game.
 
-A separate 104-seed test checked paths through 2,288 generated locations and 2,600 reward offers. In this build a left-side approach at the nest can briefly put the bird behind the health bar. The ground warning stays visible. The game source and production art remain private. These measurements use scripted input. First-time player feedback is still pending.
+Five real-time runs on an Apple M2 at 2560 × 1440 gave a 95th percentile frame interval of 17.18 ms. Of 34,438 intervals, 4 exceeded 25 ms. The 95th percentile for the 83 room transitions was 17.45 ms. Camera positions stayed on the logical pixel grid within recording precision across 14,437 pairs of panning frames at constant zoom.
+
+A separate 104-seed test checked paths through 2,288 generated locations and 2,600 reward offers. All runs used scripted inputs. The game source and production artwork remain private.
 
 ## Earlier experiment · Bank shot
 
