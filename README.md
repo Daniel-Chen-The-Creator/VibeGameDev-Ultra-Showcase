@@ -13,11 +13,13 @@
 
 The camera now keeps the observer, the person bowing and the guest in view at all 47 tables. Press E in the central aisle to watch. If you get too close, your silhouette fades and the water spirit settles beside your coat. Walk or dodge to leave the close view. A single candle follows the procession.
 
-**Local Mac build 0.5.3** passed 25,948 checks in 69 groups. The exported game data passed another 4,943 checks. Nine scripted journeys covered 31 story events. All 72 recorded event outcomes matched between the project and the exported game.
+In nine locations, music now starts from its cue point just after the first new frame is drawn. Hold a movement key as you cross a doorway, then tap an arrow key to strike in the next room. If you were holding Shift before you entered, releasing it on the other side costs no ink.
 
-Five real-time runs on an Apple M2 at 2560 × 1440 gave a 95th percentile frame interval of 17.19 ms. Fifteen of 34,447 intervals exceeded 25 ms, eleven of them during room changes. A separate 104-seed test checked paths through 2,288 generated locations and 2,600 reward offers.
+**Local Mac build 0.5.4** passed 26,173 checks in 71 groups. The exported game data passed 5,168 checks. Nine scripted journeys covered 31 story events. All 72 required outcomes and four additional event records matched between the project and the exported game.
 
-The game source and production art remain private. These measurements use scripted input. First-time player feedback is still pending.
+Five real-time runs on an Apple M2 at 2560 × 1440 gave a 95th percentile frame interval of 17.18 ms. Of 34,448 intervals, 3 exceeded 25 ms. The 95th percentile for the 83 room transitions was 17.39 ms. Camera positions stayed on the logical pixel grid within recording precision across 14,440 pairs of panning frames at constant zoom.
+
+A separate 104-seed test checked paths through 2,288 generated locations and 2,600 reward offers. In this build a left-side approach at the nest can briefly put the bird behind the health bar. The ground warning stays visible. The game source and production art remain private. These measurements use scripted input. First-time player feedback is still pending.
 
 ## Earlier experiment · Bank shot
 
