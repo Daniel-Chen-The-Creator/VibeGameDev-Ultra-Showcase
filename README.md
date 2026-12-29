@@ -11,19 +11,15 @@
 - After clearing a room and choosing whether to take its reward, look for one of three optional lantern vigils. Hold out for two more waves to earn ink and a paper ward.
 - Revisit a decision at the well or begin a fresh run with the techniques you learned. The interface supports Simplified Chinese and English.
 
-The camera keeps the observer, the person bowing and the guest in view at all 47 tables. Press E in the central aisle to watch. If you get too close, your silhouette fades and the water spirit settles beside your coat. Walk or dodge to leave the close view. A single candle follows the procession.
+**Local Mac build 0.5.7** focuses on reading attacks, moving independently of the sword and hearing each strike at the right time.
 
-At the nest, watch the golden eye and step out of the ring. The bird banks into view before a left-side dive. The lantern display folds into a single row as you approach it. You can still see your health, ink, dodge timer and paper ward while moving along the wall.
+- A braced shoulder, a drawn bow or a folding wing now warns you of an attack. The default and short-trail modes remove the colored attack guides. High contrast keeps them available. All three use the same projectile and damage rules.
+- Tap Space to dodge along your movement direction. Keep an arrow held to resume striking after a dodge, or release it to stop. Press Tab for a paused map of the places you have visited. Press Enter to stop a spoken line and its queued reply.
+- Spirit companions make room for an enemy’s hands and weapon as an attack develops. Across 16 matched blade and spear frames with three spirits, the share of affected arm and weapon pixels fell from 22.83% to 2.10%. The closest spear view still showed 8.28% overlap.
 
-Two cool highlights at the top of the swordsman’s hair help trace his movement past the seated guests. They fade as he slows. The hem stays dark, leaving the orange shoulder as his main color cue.
+The focused source suite passed 1,007 checks. The exported game passed 1,338, including three rendered groups. On an Apple M2 at 2560 × 1440, 160 simulated inputs took a median 11.45 ms and a 95th percentile 16.78 ms to reach the next drawing callback. The slowest took 28.07 ms. This excludes hardware latency. Eight landed sword attacks started the swing and contact sounds at the same mixer sample. Four misses played no contact sound.
 
-On the test Mac, the idle title drew about 20 frames per second with the previous frame cap. With the new 30 fps cap, the first four-second sample averaged 21.1 fps and skipped 21 animation steps. A second run stopped before measuring. A repeat after a simulated focus event averaged 22.3 fps and skipped 18 steps. Navigation and play have a 60 fps cap. Switching away pauses play and lowers the cap to 15 fps.
-
-**Local Mac build 0.5.6** completed 24,519 passing checks across 62 of 71 planned groups. We redirected the remaining testing to the next build’s combat controls and audio timing. The exported game data passed 5,503 checks. Nine scripted journeys covered 31 story events. All 72 required outcomes and four additional event records matched between the project and the exported game.
-
-In five real-time runs on an Apple M2 at 2560 × 1440, the 95th percentile frame interval was 17.89 ms. Of 32,913 intervals, 94 exceeded 25 ms. Across 1,610 input groups, the 95th percentile time from an injected command to the next frame was 16.91 ms, excluding keyboard and display latency. Three runs had gaps of roughly eight seconds between draw callbacks. A window trace during one gap reported that it could not draw for 480 updates. In a separate visible-window replay of the same scene the longest interval was 68.4 ms.
-
-A separate 104-seed test checked paths through 2,288 generated locations and 2,600 reward offers. These results come from scripted runs. The game source and production artwork remain private.
+The previous build, 0.5.6, completed nine scripted journeys across 31 story events. A separate 104-seed test checked 2,288 locations and 2,600 reward offers. The 0.5.7 tests concentrated on controls, animation cues and audio timing. The source and production artwork remain private.
 
 ## Earlier experiment · Bank shot
 
