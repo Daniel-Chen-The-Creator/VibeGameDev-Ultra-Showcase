@@ -11,9 +11,11 @@
 - After clearing a room and choosing whether to take its reward, look for one of three optional lantern vigils. Hold out for two more waves to earn ink and a paper ward.
 - Revisit a decision at the well or begin a fresh run with the techniques you learned. The interface supports Simplified Chinese and English.
 
-Nine scripted journeys covered 31 story events and matched the exported game data. The integration build passed 25,225 checks across 65 groups. Reviewing the rendered frames revealed places where captions obscured an attack warning. A follow-up pass is checking these in both languages.
+In the latest playtest, close-range talismans moved clear of the hero’s shoulders. The half-slope warning now leaves the arrow fan visible in both languages. At the bridge, captions stayed clear of the sweep in both camera modes. Pausing and releasing the attack key no longer leaves a stray sword trail.
 
-The game source and production art remain private. The tests measure scripted play on an Apple M2 Mac. First-time player feedback is still pending.
+Nine scripted journeys covered 31 story events. All 72 recorded event outcomes matched between the project and the exported game. The 0.5.0 revision passed 25,416 checks across 65 groups. Its exported game data passed a separate 4,463 checks.
+
+The game source and production art remain private. Testing used scripted input on an Apple M2 Mac. First-time player feedback is still pending.
 
 ## Earlier experiment · Bank shot
 
