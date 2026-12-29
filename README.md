@@ -4,18 +4,18 @@
 
 ## Shentian · 沉天
 
-**Two Lanterns** and **Please Leave My Name** are playable in the second local Mac build. The two chapters span 22 locations. Your preparations decide which of three routes you can take, and each carries a different cost.
+**Two Lanterns** and **Please Leave My Name** are playable in the Mac demo. The two chapters span 22 locations. Your preparations decide which of three routes you can take, and each carries a different cost.
 
 - Move with WASD, strike with the arrow keys and trace a talisman with Shift. Keep walking across doorways. Switch between a following camera and a fixed wide view.
 - Try two swords, three spirit companions and twelve illustrated techniques. You can also finish the story without upgrades or companions.
 - After clearing a room and choosing whether to take its reward, look for one of three optional lantern vigils. Hold out for two more waves to earn ink and a paper ward.
 - Revisit a decision at the well or begin a fresh run with the techniques you learned. The interface supports Simplified Chinese and English.
 
-The latest build sharpens the ground, hems and sword silhouettes for Retina displays. At the nest, a diving threat casts a shadow. The prompt now tells you how to get clear, then recedes once you move to safety. A candle marks each bow at the banquet.
+The camera now keeps the observer, the person bowing and the guest in view at all 47 tables. Press E in the central aisle to watch. If you get too close, your silhouette fades and the water spirit settles beside your coat. Walk or dodge to leave the close view. A single candle follows the procession.
 
-**Local Mac build 0.5.2** passed 25,801 checks in 68 groups. The exported game data passed another 4,796 checks. Nine scripted journeys covered 31 story events. All 72 recorded event outcomes matched between the project and the exported game.
+**Local Mac build 0.5.3** passed 25,948 checks in 69 groups. The exported game data passed another 4,943 checks. Nine scripted journeys covered 31 story events. All 72 recorded event outcomes matched between the project and the exported game.
 
-Across five real-time runs at 2560 × 1440 on an Apple M2, the 95th percentile frame interval was 17.19 ms. Seven of 34,443 intervals exceeded 25 ms. A separate 104-seed test checked paths through 2,288 generated locations and 2,600 reward offers.
+Five real-time runs on an Apple M2 at 2560 × 1440 gave a 95th percentile frame interval of 17.19 ms. Fifteen of 34,447 intervals exceeded 25 ms, eleven of them during room changes. A separate 104-seed test checked paths through 2,288 generated locations and 2,600 reward offers.
 
 The game source and production art remain private. These measurements use scripted input. First-time player feedback is still pending.
 
