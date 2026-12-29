@@ -4,11 +4,13 @@
 
 ## Shentian · 沉天
 
-**M1 · Flooded terraces.** A herd is running uphill. You can intercept the first charge with a wooden sword, then use a fire talisman to turn the herd away from an injured porter. Stop the bleeding and decide how to get him out. A rope works even with no ink. Watching a water spirit and anchoring a stroke to a rock teaches a technique you can use again.
+**Act I · Two Lanterns** is playable from the temple gate to the county entrance in our private Godot build. Travel with a funeral procession, make a rescue in a flooded rice field, and decide when to stay behind. The first reward room offers three sword-and-talisman upgrades and a second weapon to try.
 
-WASD moves Shen Yan. The arrow keys strike independently. The menu offers English and Simplified Chinese, hold or toggle casting, separate music and effects controls, and a dialogue skip option.
+- Move with WASD and strike independently with the arrow keys. Hold or toggle Shift to draw a talisman.
+- A missed lesson can be practiced later. Learning a technique and inviting a spirit to join you are separate choices.
+- Simplified Chinese and English are available. The title artwork, music and effects have separate presentation layers.
 
-The first encounter passed 59 automated gameplay checks in both source-only and imported builds. A separate Godot window run passed 76 checks including image captures. These checks cover a rescue after all enemies are gone, both rescue methods, interruption, death and retry. The full two-chapter journey and player testing are still in progress.
+Our macOS integration run passed 1,088 automated checks across source, imported and rendered builds. The tests covered optional encounters, recovery after a failed save, repeatable room layouts and the transition to Act II. This is a development milestone. Act II is in development, and player feedback is still to come.
 
 ## Earlier experiment · Bank shot
 
