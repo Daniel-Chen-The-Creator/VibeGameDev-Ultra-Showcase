@@ -4,13 +4,16 @@
 
 ## Shentian · 沉天
 
-**Two Lanterns** and **Please Leave My Name** now play from the title screen through the end of the second chapter. The private Godot build contains 22 locations. Your preparations affect which of three paths you can take. Each path has a different cost and an optional investigation.
+**Two Lanterns** and **Please Leave My Name** are playable in the second local Mac build. The two chapters span 22 locations. Your preparations decide which of three routes you can take, and each carries a different cost.
 
-- Walk with WASD, strike with the arrow keys and trace a talisman with Shift. You can use a press-and-release gesture or toggle the brush.
-- Choose between two swords, twelve upgrades and three spirit companions. The story also works with no upgrades or companions.
-- Reconsider a decision at the well, or start another run with the techniques you learned. The folio supports English and Simplified Chinese.
+- Move with WASD, strike with the arrow keys and trace a talisman with Shift. Keep walking across doorways. Switch between a following camera and a fixed wide view.
+- Try two swords, three spirit companions and twelve illustrated techniques. You can also finish the story without upgrades or companions.
+- After clearing a room and choosing whether to take its reward, look for one of three optional lantern vigils. Hold out for two more waves to earn ink and a paper ward.
+- Revisit a decision at the well or begin a fresh run with the techniques you learned. The interface supports Simplified Chinese and English.
 
-Nine automated playthroughs covered all 31 story events. The macOS integration run passed 9,673 checks in 48 groups. A follow-up audio cleanup patch preserved the results of all nine journeys. These are scripted tests. First-time player feedback and real-time frame pacing are still being evaluated.
+Nine scripted journeys covered 31 story events and matched the exported game data. The integration build passed 25,225 checks across 65 groups. Reviewing the rendered frames revealed places where captions obscured an attack warning. A follow-up pass is checking these in both languages.
+
+The game source and production art remain private. The tests measure scripted play on an Apple M2 Mac. First-time player feedback is still pending.
 
 ## Earlier experiment · Bank shot
 
