@@ -4,13 +4,11 @@
 
 ## Shentian · 沉天
 
-A second prototype explores a different question. Can you keep moving away from danger while striking back in another direction?
+**M1 · Flooded terraces.** A herd is running uphill. You can intercept the first charge with a wooden sword, then use a fire talisman to turn the herd away from an injured porter. Stop the bleeding and decide how to get him out. A rope works even with no ink. Watching a water spirit and anchoring a stroke to a rock teaches a technique you can use again.
 
-**M0 · First integration.** Move with WASD and press an arrow key to turn and strike. The first Godot test connects the player to a live target. A single swing reduces its health from 60 to 48. Replaying the same hit leaves it at 48, and retrying resets it to 60. The injured bystander takes no sword damage.
+WASD moves Shen Yan. The arrow keys strike independently. The menu offers English and Simplified Chinese, hold or toggle casting, separate music and effects controls, and a dialogue skip option.
 
-The input tests cover all 16 pairings of cardinal movement and attack directions. These are automated checks. Player preference and difficulty still need playtesting.
-
-Next up is a rescue in flooded terraces, the first playable encounter in a planned two-chapter demo.
+The first encounter passed 59 automated gameplay checks in both source-only and imported builds. A separate Godot window run passed 76 checks including image captures. These checks cover a rescue after all enemies are gone, both rescue methods, interruption, death and retry. The full two-chapter journey and player testing are still in progress.
 
 ## Earlier experiment · Bank shot
 
