@@ -4,13 +4,13 @@
 
 ## Shentian · 沉天
 
-**Act I · Two Lanterns** is playable from the temple gate to the county entrance in our private Godot build. Travel with a funeral procession, make a rescue in a flooded rice field, and decide when to stay behind. The first reward room offers three sword-and-talisman upgrades and a second weapon to try.
+**Two Lanterns** and the opening of **Please Leave My Name** now connect across 13 locations in the private Godot build. Follow a procession through a flooded valley. Decisions you make before leaving town change which routes are available at the old well.
 
-- Move with WASD and strike independently with the arrow keys. Hold or toggle Shift to draw a talisman.
-- A missed lesson can be practiced later. Learning a technique and inviting a spirit to join you are separate choices.
-- Simplified Chinese and English are available. The title artwork, music and effects have separate presentation layers.
+- Walk with WASD and strike independently with the arrow keys. Use Shift to trace a talisman and Space to turn a dodge into a corner in the stroke.
+- Try two swords and twelve upgrades. Learn a technique from a spirit, invite it to travel with you, or go on alone.
+- Tab opens a bilingual folio. Pin one technique beneath the lantern or reassign a companion when the area is safe. Projectile visibility has three settings.
 
-Our macOS integration run passed 1,088 automated checks across source, imported and rendered builds. The tests covered optional encounters, recovery after a failed save, repeatable room layouts and the transition to Act II. This is a development milestone. Act II is in development, and player feedback is still to come.
+The macOS integration run passed 2,824 automated checks in 27 groups. Eight preparation combinations were played through to the junction. Across a 244-frame test, all three projectile styles produced identical trajectories and health changes. The current build stops at the route choice. The three paths and their shared ending are in development. Player testing is still ahead.
 
 ## Earlier experiment · Bank shot
 
